@@ -1,0 +1,26 @@
+{
+	"id": "roland-xs42h",
+	"name": "Roland XS-42H",
+	"shortname": "XS-42H",
+	"description": "",
+	"version": "2.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-roland-xs42h.git",
+	"bugs": "https://github.com/bitfocus/companion-module-roland-xs42h/issues",
+	"maintainers": [
+		{
+			"name": "Joseph Adams",
+			"email": "josephdadams@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Roland",
+	"products": ["XS-42H"],
+	"keywords": []
+}

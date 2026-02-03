@@ -1,2 +1,3 @@
-# companion-module-roland-xs42h
-See HELP.md and LICENSE
+# companion-module-[replace with module name]
+
+See [HELP.md](./companion/HELP.md) and [LICENSE](./LICENSE)
