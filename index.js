@@ -2,6 +2,7 @@
 
 var tcp = require('../../tcp');
 var instance_skel = require('../../instance_skel');
+var buildCommand = require('./commands');
 var debug;
 var log;
 
@@ -286,37 +287,8 @@ instance.prototype.actions = function() {
 instance.prototype.action = function(action) {
 
 	var self = this;
-	var cmd;
 	var options = action.options;
-	
-	var lf = '\u000a';
-	
-	switch(action.action) {
-		case 'specify_transition_time':
-			cmd = 'set,10,19,0,' + options.value + lf;
-			break;
-		case 'switch_scenes':
-			cmd = 'set,11,11,0,' + options.scene + lf;
-			break;
-		case 'select_input_output1':
-			cmd = 'set,11,10,0,' + options.input + lf;
-			break;
-		case 'select_input_output2':
-			cmd = 'set,11,10,1,' + options.input + lf;
-			break;
-		case 'adjust_inputvolume_mixer1':
-			cmd = 'set,' + options.scene + ',1,' + options.input + ',' + options.value + lf;
-			break;
-		case 'adjust_overallvolume_mixer1':
-			cmd = 'set,' + options.scene + ',2,0,' + options.value + lf;
-			break;
-		case 'adjust_inputvolume_mixer2':
-			cmd = 'set,' + options.scene + ',8,' + options.input + ',' + options.value + lf;
-			break;
-		case 'adjust_overallvolume_mixer2':
-			cmd = 'set,' + options.scene + ',9,0,' + options.value + lf;
-			break;
-	}
+	var cmd = buildCommand(action.action, options);
 
 	if (cmd !== undefined) {
 		if (self.socket !== undefined && self.socket.connected) {
