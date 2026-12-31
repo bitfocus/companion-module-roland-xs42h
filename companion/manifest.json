@@ -1,9 +1,11 @@
 {
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
 	"id": "roland-xs42h",
-	"name": "Roland XS-42H",
+	"name": "roland-xs42h",
 	"shortname": "XS-42H",
-	"description": "",
-	"version": "2.0.0",
+	"description": "Controls a Roland XS-42H matrix switcher",
+	"version": "0.0.0",
 	"license": "MIT",
 	"repository": "git+https://github.com/bitfocus/companion-module-roland-xs42h.git",
 	"bugs": "https://github.com/bitfocus/companion-module-roland-xs42h/issues",
@@ -14,7 +16,7 @@
 		}
 	],
 	"runtime": {
-		"type": "node22",
+		"type": "node26",
 		"api": "nodejs-ipc",
 		"apiVersion": "0.0.0",
 		"entrypoint": "../src/main.js"
@@ -22,5 +24,5 @@
 	"legacyIds": [],
 	"manufacturer": "Roland",
 	"products": ["XS-42H"],
-	"keywords": []
+	"keywords": ["Vision mixer", "Video switcher", "Matrix"]
 }
